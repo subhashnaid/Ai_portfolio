@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 3. Typewriter Effect
-    const phrases = ['AI Engineer', 'Backend Engineer', 'AI Systems Developer'];
+    const phrases = ['AI / GenAI Developer', 'Full-Stack Developer', 'Agentic AI Engineer', 'Computer Vision Developer'];
     let phraseIndex = 0;
     let charIndex = 0;
     let isDeleting = false;

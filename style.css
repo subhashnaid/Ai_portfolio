@@ -427,6 +427,68 @@ h6 {
   color: var(--accent-cyan);
 }
 
+/* EXPERIENCE SECTION */
+.experience {
+  padding: var(--section-pad);
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.experience-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  border: 1px solid var(--border-light);
+  transition: var(--transition);
+}
+
+.experience-card:hover {
+  border-color: var(--border-cyan);
+  background-color: var(--bg-card-hover);
+  transform: translateY(-3px);
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.experience-role {
+  font-size: 1.5rem;
+  color: var(--text-main);
+  margin-bottom: 0.25rem;
+}
+
+.experience-company {
+  color: var(--accent-cyan);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.experience-duration {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: var(--accent-cyan);
+  background-color: var(--accent-cyan-dim);
+  border: 1px solid var(--border-cyan);
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-pill);
+}
+
+.experience-highlights {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
 /* SKILLS SECTION */
 .skills {
   padding: var(--section-pad);
